@@ -1,0 +1,21 @@
+# Environments
+env/
+.venv/
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Other
+.DS_Store
+
+# Environment variables
+.env
+
+# Data files
+*.xlsx
+*.pdf

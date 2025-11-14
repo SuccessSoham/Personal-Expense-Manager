@@ -1,0 +1,13 @@
+streamlit
+pandas
+openpyxl
+langchain
+langchain-community
+langchain-experimental
+langchain-google-genai
+google-generativeai
+sentence-transformers
+faiss-cpu
+torch
+plotly
+tabulate
